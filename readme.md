@@ -41,7 +41,7 @@
 
 📍 &nbsp; Based in **Egypt** 🇪🇬
 
-📄 &nbsp; Check out my **[Resume / CV](https://drive.google.com/file/d/1isGV7C14_dBBvhlfJWDReY3I4luw2rtq/view?usp=sharing)**
+📄 &nbsp; Check out my **[Resume / CV](https://drive.google.com/file/d/19nZJY4rC8D6GPhFVE00GbKXBY-vMwERn/view?usp=sharing)**
 
 <br clear="both" />
 
